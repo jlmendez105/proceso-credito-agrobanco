@@ -13,7 +13,7 @@
 <body>
 <header class="nav"><div class="wrap nav-in">
 <span class="brand">Proceso crediticio · Agrobanco</span>
-<nav><a href="#enfoque">Enfoque</a><a href="#proceso">Proceso</a><a href="#paquetes">Paquetes</a><a href="#integracion">Integración</a><a href="#nosotros">Nosotros</a><a class="navbtn" href="presentacion">▶ Presentación</a></nav>
+<nav><a href="#enfoque">Enfoque</a><a href="#proceso">Proceso</a><a href="#paquetes">Paquetes</a><a href="#nosotros">Nosotros</a><a class="navbtn" href="presentacion">▶ Presentación</a></nav>
 </div></header>
 <main>
 
@@ -53,9 +53,9 @@
 <div class="box green c"><span class="num">4</span><h3>Formalización</h3></div><i class="arr s"></i>
 <div class="box green c"><span class="num">5</span><h3>Desembolso</h3></div>
 </div>
-<p class="band gold c">Transversal: seguridad, integridad y completitud de la información</p>
+<p class="band gold c">Transversal: tiempos de ciclo, traspasos, controles y calidad de la información</p>
 <p class="lbl">Lo que buscamos en cada etapa</p>
-<div class="grid g4 tight4"><div class="box"><h3>Esperas entre etapas</h3></div><div class="box"><h3>Reprocesos por expediente incompleto</h3></div><div class="box"><h3>Doble digitación</h3></div><div class="box"><h3>Excepciones sin criterio claro</h3></div></div>
+<div class="grid g4 tight4"><div class="box"><h3>Esperas entre etapas</h3></div><div class="box"><h3>Reprocesos</h3></div><div class="box"><h3>Doble digitación</h3></div><div class="box"><h3>Claridad en excepciones y requisitos</h3></div></div>
 </div></section>
 
 <section class="paper"><div class="wrap">
@@ -74,50 +74,42 @@
 <h2>Cuatro paquetes, cada uno con su entregable</h2>
 <p class="note">De menor a mayor intervención tecnológica · cada paquete se contrata por separado</p>
 <div class="pkgs">
-<div class="pk1"><div class="box h1b"><span class="chip dk">P1</span><h3>Diagnóstico y propuestas</h3><p>Proceso actual y mejoras</p></div>
-<div class="box det"><ul><li>Objetivos y capacidades</li><li>Línea base de tiempos</li><li>Mejoras priorizadas</li></ul><span class="chip end">Validado con equipo central</span></div></div>
-<div class="pk1"><div class="box h2b"><span class="chip dk">P2</span><h3>Política y proceso</h3><p>Sin tocar el core</p></div>
-<div class="box det"><ul><li>Reducción de tiempos</li><li>Autonomías y excepciones</li><li>Requisitos por caso</li></ul><span class="chip end">Piloto → despliegue ola 1</span></div></div>
-<div class="pk1"><div class="box h3b"><span class="chip dk">P3</span><h3>Inteligencia operativa</h3><p>Solo lee del core</p></div>
-<div class="box det"><ul><li>Tableros y alertas</li><li>Validación de expedientes</li><li>Automatismos para usuarios</li></ul><span class="chip end">Piloto → despliegue</span></div></div>
-<div class="pk1"><div class="box green h4b"><span class="chip gd">P4</span><h3>Integración con TI</h3><p>Sujeta a viabilidad y alcance</p></div>
-<div class="box det"><ul><li>Diagnóstico de integración</li><li>APIs y adaptadores por etapas</li><li>Co-diseño con TI</li></ul><span class="chip end">Piloto → despliegue</span></div></div>
+<div class="pk1"><div class="box h1b"><span class="chip dk">P1</span><h3>Diagnóstico y propuestas</h3></div>
+<div class="box det"><ul><li>Entendimiento en campo y en oficina central</li><li>Revisión de políticas</li><li>Propuestas específicas de mejora</li></ul><span class="chip end">Validado con equipo central</span></div></div>
+<div class="pk1"><div class="box h2b"><span class="chip dk">P2</span><h3>Implementación en política y proceso</h3></div>
+<div class="box det"><ul><li>Piloto implementado</li><li>Despliegue de la ola 1</li><li>Ruta para el despliegue total</li></ul><span class="chip end">Implementación, sin tocar el core</span></div></div>
+<div class="pk1"><div class="box h3b"><span class="chip dk">P3</span><h3>Implementación de inteligencia operativa</h3></div>
+<div class="box det"><ul><li>Tableros, alertas y validación que leen del core</li><li>Desarrollos que funcionan por fuera del core</li><li>Piloto y despliegue</li></ul><span class="chip end">Implementación, sin escribir en el core</span></div></div>
+<div class="pk1"><div class="box green h4b"><span class="chip gd">P4</span><h3>Integración con el core</h3></div>
+<div class="box det"><ul><li>Alcance y complejidad por definir</li><li>Parte de lo existente</li><li>APIs o adaptadores, con controles ante fallas</li></ul><span class="chip gd end">Por etapas, junto a TI</span></div></div>
 </div>
 </div></section>
 
-<section id="integracion" class="paper"><div class="wrap">
-<h2>Integración: todo pasa por un adaptador al core</h2>
-<div class="two">
-<div class="vflow"><div class="box"><h3>Nuevas herramientas</h3></div><i class="arr down"></i><div class="box gd"><h3>Adaptador</h3></div><i class="arr down"></i><div class="box dk"><h3>Core actual</h3></div></div>
-<div><p class="lbl">Rutas, en orden de preferencia</p>
-<div class="routes"><p class="r1">1 · APIs</p><p class="r2">2 · Mensajes o colas</p><p class="r3">3 · Archivos por lote</p><p class="r4">4 · Robot: solo contingencia</p></div></div>
-</div>
-<div class="grid g5"><div class="box c"><h3>Clave única</h3></div><div class="box c"><h3>Consultar antes de reintentar</h3></div><div class="box c"><h3>Plan de pagos verificado</h3></div><div class="box c"><h3>Conciliación</h3></div><div class="box c"><h3>Sin atajos al core</h3></div></div>
+<section id="indicadores" class="paper"><div class="wrap">
+<h2>Créditos desembolsados según días, por etapa</h2>
+<p class="note">% de créditos según días de la solicitud al desembolso · cifras ilustrativas, la línea base y las metas se definen con Agrobanco</p>
+<div class="chart"><div class="bars"><div class="barcol"><div class="bar"><div class="seg" style="height:5%;background:#123522;color:#F6F4EC" title="Hoy: 5% en 1 día"></div><div class="seg" style="height:10%;background:#2E6B45;color:#F6F4EC" title="Hoy: 10% en 2 días">10%</div><div class="seg" style="height:15%;background:#5C9A71;color:#10291B" title="Hoy: 15% en 3 días">15%</div><div class="seg" style="height:35%;background:#93BEA0;color:#10291B" title="Hoy: 35% en 4 a 7 días">35%</div><div class="seg" style="height:35%;background:#C6DCCB;color:#10291B" title="Hoy: 35% en Más de 7 días">35%</div></div><p>Hoy</p></div><div class="barcol"><div class="bar"><div class="seg" style="height:10%;background:#123522;color:#F6F4EC" title="Tras P2: 10% en 1 día">10%</div><div class="seg" style="height:20%;background:#2E6B45;color:#F6F4EC" title="Tras P2: 20% en 2 días">20%</div><div class="seg" style="height:25%;background:#5C9A71;color:#10291B" title="Tras P2: 25% en 3 días">25%</div><div class="seg" style="height:30%;background:#93BEA0;color:#10291B" title="Tras P2: 30% en 4 a 7 días">30%</div><div class="seg" style="height:15%;background:#C6DCCB;color:#10291B" title="Tras P2: 15% en Más de 7 días">15%</div></div><p>Tras P2</p></div><div class="barcol"><div class="bar"><div class="seg" style="height:20%;background:#123522;color:#F6F4EC" title="Tras P3: 20% en 1 día">20%</div><div class="seg" style="height:25%;background:#2E6B45;color:#F6F4EC" title="Tras P3: 25% en 2 días">25%</div><div class="seg" style="height:25%;background:#5C9A71;color:#10291B" title="Tras P3: 25% en 3 días">25%</div><div class="seg" style="height:22%;background:#93BEA0;color:#10291B" title="Tras P3: 22% en 4 a 7 días">22%</div><div class="seg" style="height:8%;background:#C6DCCB;color:#10291B" title="Tras P3: 8% en Más de 7 días">8%</div></div><p>Tras P3</p></div><div class="barcol"><div class="bar"><div class="seg" style="height:35%;background:#123522;color:#F6F4EC" title="Tras P4: 35% en 1 día">35%</div><div class="seg" style="height:30%;background:#2E6B45;color:#F6F4EC" title="Tras P4: 30% en 2 días">30%</div><div class="seg" style="height:20%;background:#5C9A71;color:#10291B" title="Tras P4: 20% en 3 días">20%</div><div class="seg" style="height:12%;background:#93BEA0;color:#10291B" title="Tras P4: 12% en 4 a 7 días">12%</div><div class="seg" style="height:3%;background:#C6DCCB;color:#10291B" title="Tras P4: 3% en Más de 7 días"></div></div><p>Tras P4</p></div></div><ul class="legend"><li><i style="background:#123522"></i>1 día</li><li><i style="background:#2E6B45"></i>2 días</li><li><i style="background:#5C9A71"></i>3 días</li><li><i style="background:#93BEA0"></i>4 a 7 días</li><li><i style="background:#C6DCCB"></i>Más de 7 días</li></ul></div>
+<table class='sr'><caption>% de créditos desembolsados según días (ilustrativo)</caption><tr><th>Etapa</th><th>1 día</th><th>2 días</th><th>3 días</th><th>4 a 7 días</th><th>Más de 7 días</th></tr><tr><td>Hoy</td><td>5%</td><td>10%</td><td>15%</td><td>35%</td><td>35%</td></tr><tr><td>Tras P2</td><td>10%</td><td>20%</td><td>25%</td><td>30%</td><td>15%</td></tr><tr><td>Tras P3</td><td>20%</td><td>25%</td><td>25%</td><td>22%</td><td>8%</td></tr><tr><td>Tras P4</td><td>35%</td><td>30%</td><td>20%</td><td>12%</td><td>3%</td></tr></table>
 </div></section>
 
-<section id="indicadores"><div class="wrap">
-<h2>Indicadores a definir con Agrobanco, ligados a tiempos</h2>
-<div class="box dk kpi"><p class="lbl gold">Indicador principal</p><h3>% de créditos desembolsados en X días</h3>
-<div class="timeline"><span class="chip gd">Solicitud</span><i></i><span class="chip ghost">X días</span><i></i><span class="chip gd">Desembolso</span></div></div>
-<div class="grid g2b"><div class="box"><h3>Tiempo por etapa</h3></div><div class="box"><h3>Expedientes completos al primer intento</h3></div></div>
-</div></section>
-
-<section id="nosotros" class="paper"><div class="wrap">
+<section id="nosotros"><div class="wrap">
 <p class="eyebrow">Por qué nosotros · Quiénes somos</p>
 <h2 class="wideh">Conocemos el crédito desde dentro</h2>
 <div class="who"><p>Ejecutivos con más de 20 años en banca regional · Perú y Colombia</p>
 <span class="flag pe" role="img" aria-label="Bandera de Perú"><i></i><i></i><i></i></span>
 <span class="flag co" role="img" aria-label="Bandera de Colombia"><i></i><i></i><i></i></span></div>
-<div class="grid g3 creds">
-<div class="cred"><span>+20 años</span><p>En banca regional, del lado del negocio y de la operación</p></div>
-<div class="cred"><span>Banca y pyme</span><p>Procesos de crédito de la originación al desembolso</p></div>
-<div class="cred"><span>2 países</span><p>Experiencia en Perú y Colombia</p></div>
-</div>
-<div class="grid g2b cols">
-<div class="col"><h3>Dirección de proyectos y procesos</h3><p>Gerencia fraccional de proyectos de producto, procesos y negocio, con fases, puntos de decisión y avance visible.</p></div>
-<div class="col"><h3>Soluciones tecnológicas e integración</h3><p>Inteligencia operativa, automatización e integraciones con el core vía APIs y adaptadores, junto a TI.</p></div>
+<div class="grid g2b creds">
+<div class="cred"><span>Procesos y banca</span><p>Crédito de banca y pyme: políticas, riesgo y operación, de la originación al desembolso.</p></div>
+<div class="cred green2"><span>Tecnología y banca</span><p>Inteligencia operativa, automatización e integración con el core.</p></div>
 </div>
 <p class="sig"><b>Jose Luis Méndez</b><br>Directivo fraccional | Consultor</p>
+</div></section>
+
+<section id="cierre" class="dark"><div class="wrap">
+<div class="grid g2b">
+<a class="endcard gold" href="propuesta.pdf" download><b>Descargar la propuesta en PDF</b><span>Documento con todas las láminas</span></a>
+<a class="endcard" href="presentacion"><b>Ver en modo presentación</b><span>Pantalla completa, con flechas</span></a>
+</div>
 </div></section>
 </main>
 <footer class="dark foot"><div class="wrap">Optimización del proceso crediticio en Agrobanco · Presentación preparada para Agrobanco</div></footer>
