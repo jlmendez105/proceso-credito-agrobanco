@@ -166,3 +166,5 @@ td.us{background:#E3EDE5;color:var(--dark);font-weight:600}
 .endcard b{font-family:'Space Grotesk',Arial,sans-serif;font-size:24px}.endcard span{color:var(--mist)}
 .endcard.gold{background:var(--gold);border-color:var(--gold);color:var(--dark)}.endcard.gold span{color:var(--dark)}
 @media (max-width:600px){.bar{width:64px;height:260px}.bars{gap:12px}}
+
+.vid{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#183A27;margin-bottom:28px}
